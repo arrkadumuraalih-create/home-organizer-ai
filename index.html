@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Organizer AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🏡 Home Organizer AI</h1>
+    <p>Your smart assistant for a better organized home</p>
+</header>
+
+<main>
+    <section class="welcome">
+        <h2>Welcome Home!</h2>
+        <p>Manage your home activities in one place.</p>
+    </section>
+
+    <section class="card">
+        <h2>📝 Daily Tasks</h2>
+        <input id="taskInput" placeholder="Enter your task">
+        <button onclick="addTask()">Add Task</button>
+        <ul id="taskList"></ul>
+    </section>
+
+    <section class="card">
+        <h2>🛒 Shopping List</h2>
+        <input id="shopInput" placeholder="Enter shopping item">
+        <button onclick="addShopping()">Add Item</button>
+        <ul id="shopList"></ul>
+    </section>
+
+    <section class="card">
+        <h2>🤖 AI Home Suggestions</h2>
+        <p id="suggestion">Click below for a smart home tip.</p>
+        <button onclick="getSuggestion()">Get Suggestion</button>
+    </section>
+</main>
+
+<footer>
+    <p>Home Organizer AI | Web Technology Project</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
